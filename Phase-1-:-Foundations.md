@@ -1,6 +1,4 @@
-# Phase 1 — Foundations
- 
-**Previous:** [Home](Home) | **Next:** [Phase 2 — Command Line](Phase-2-Command-Line)
+ **Previous:** [Home](Home) | **Next:** [Phase 2 — Command Line](Phase-2-Command-Line)
  
 ---
  
