@@ -1,6 +1,6 @@
 ![alt](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/330px-Tux.svg.png)
 
- 
+# Linux 
 A complete, practical reference for learning Linux from first principles to professional administration.
 Every concept is taught with real commands, real output, and real explanations of what is happening underneath.
  
@@ -18,28 +18,28 @@ Every page follows the same structure: concept, why it matters, how it works, ha
  
 | Phase | Topic | What You Will Learn |
 |-------|-------|---------------------|
-| [Phase 1](Phase-1-Foundations) | Foundations | What Linux is, how it is structured, how to get started |
-| [Phase 2](Phase-2-Command-Line) | Command Line | Navigate, create, move, copy, delete, read files |
-| [Phase 3](Phase-3-Text-Processing) | Text Processing | Filter, search, transform text from the terminal |
-| [Phase 4](Phase-4-Users-and-Permissions) | Users and Permissions | Control who can access what and how |
-| [Phase 5](Phase-5-Processes-and-Services) | Processes and Services | Run, monitor, and control programs and background services |
-| [Phase 6](Phase-6-Networking) | Networking | Configure interfaces, test connectivity, secure remote access |
-| [Phase 7](Phase-7-Storage-and-Filesystems) | Storage and Filesystems | Manage disks, partitions, and how data is stored |
-| [Phase 8](Phase-8-Shell-Scripting) | Shell Scripting | Automate tasks with Bash scripts |
-| [Phase 9](Phase-9-System-Administration) | System Administration | Manage packages, logs, performance, and scheduled tasks |
-| [Phase 10](Phase-10-Security) | Security | Harden a system, control access, audit events |
-| [Phase 11](Phase-11-Advanced-and-DevOps) | Advanced and DevOps | Containers, virtualization, kernel modules, CI/CD |
+| Phase 1| Foundations | What Linux is, how it is structured, how to get started |
+| Phase 2 | Command Line | Navigate, create, move, copy, delete, read files |
+| Phase 3 | Text Processing | Filter, search, transform text from the terminal |
+| Phase 4 | Users and Permissions | Control who can access what and how |
+| Phase 5 | Processes and Services | Run, monitor, and control programs and background services |
+| Phase 6 | Networking | Configure interfaces, test connectivity, secure remote access |
+| Phase 7 | Storage and Filesystems | Manage disks, partitions, and how data is stored |
+| Phase 8 | Shell Scripting | Automate tasks with Bash scripts |
+| Phase 9 | System Administration | Manage packages, logs, performance, and scheduled tasks |
+| Phase 10 | Security | Harden a system, control access, audit events |
+| Phase 11 | Advanced and DevOps | Containers, virtualization, kernel modules, CI/CD |
  
 ---
  
 ## Quick Reference Pages
  
-- [Essential Commands Cheatsheet](Cheatsheet-Essential-Commands)
-- [File Permissions Reference](Reference-File-Permissions)
-- [Systemd Service Reference](Reference-Systemd)
-- [Networking Commands Reference](Reference-Networking-Commands)
-- [Bash Scripting Patterns](Reference-Bash-Patterns)
-- [Troubleshooting Guide](Troubleshooting)
+- Essential Commands Cheatsheet
+- File Permissions Reference
+- Systemd Service Reference
+- Networking Commands Reference
+- Bash Scripting Patterns
+- Troubleshooting Guide
  
 ---
  
