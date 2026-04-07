@@ -1,6 +1,6 @@
 
  
-**Previous:** [Phase 1: Foundations](Phase-1:-Foundations) | **Next:** [Phase 3 — Text Processing](Phase-3-Text-Processing)
+**Previous:** [Phase 1: Foundations](Phase-1-Foundations) | **Next:** [Phase 3 — Text Processing](Phase-3-Text-Processing)
  
 ---
  
